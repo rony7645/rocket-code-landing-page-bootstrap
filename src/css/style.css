@@ -1,0 +1,261 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--primary-font);
+}
+
+/* Fonts import here  */
+
+@font-face {
+  font-family: outfit;
+  src: url(../../fonts/Outfit.ttf);
+}
+
+/* all variable here  */
+
+:root {
+  --dark: #000;
+  --ligth: #fff;
+  --primary-color: #000;
+  --secondary-color: #1abc9c;
+  --text-color: rgb(82, 82, 82);
+  --accent: #1abc9c;
+  --bg-color-grey: #f8f8f8;
+  --hover-color: #13af90;
+
+  --primary-font: outfit;
+
+  --border-radius: 10px;
+  --shadow-color: 0px 0px 25px #00000008;
+}
+
+/* typography & global option sytle here  */
+
+h1,
+h2,
+h3 {
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+h2 {
+  font-size: 45px;
+}
+p,
+li,
+a {
+  font-size: 18px;
+  font-weight: 300;
+  color: var(--text-color);
+}
+a {
+  text-decoration: none;
+}
+img {
+  width: 100%;
+  height: auto;
+}
+.img-round img {
+  border-radius: 8px;
+}
+
+.bg-grey {
+  background: var(--bg-color-grey);
+}
+.spacing-10 {
+  padding: 100px 0;
+}
+
+/* Button style here  */
+.rc-btn a {
+  display: inline-block;
+  background: var(--accent);
+  color: var(--ligth) !important;
+  border-radius: 4px;
+  padding: 15px 35px;
+  color: var(--accent);
+  font-size: 18px;
+  transition: all 0.5s;
+  font-weight: 300;
+}
+.rc-btn {
+  margin-top: 30px;
+}
+.rc-btn a:hover {
+  background: var(--hover-color);
+}
+
+/* header style here  */
+
+.header {
+  background: #fff;
+  width: 100%;
+  height: 100px;
+  display: flex;
+  align-items: center;
+  box-shadow: 0px 0px 20px #00000012;
+  z-index: 999;
+}
+.sticky-effect {
+  position: sticky;
+  top: 0;
+  animation: sticky-header 0.5s;
+}
+.remove-effect {
+  animation: remove-effect 0.5s;
+}
+@keyframes remove-effect {
+  from {
+    transform: translateY(0px);
+  }
+  to {
+    transform: translateY(-150px);
+  }
+}
+@keyframes sticky-header {
+  from {
+    transform: translateY(-150px);
+  }
+  to {
+    transform: translateY(0px);
+  }
+}
+#navbarNav {
+  justify-content: right;
+}
+.navbar-brand {
+  font-weight: 400;
+}
+.nav-item .nav-link {
+  font-weight: 300;
+  margin-left: 15px;
+  color: var(--dark);
+  font-size: 17px;
+}
+
+.nav-item .nav-link:hover {
+  color: var(--accent);
+}
+.nav-item .active {
+  color: var(--accent) !important;
+}
+
+.mobile-canvas {
+  display: none;
+}
+
+/* Hero section style here  */
+.hero {
+  background-image: url("../img/Image20240927215612.png");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  height: 800px;
+  position: relative;
+  z-index: -2;
+  padding-bottom: 130px;
+}
+.hero::before {
+  content: "";
+  background: linear-gradient(0deg, rgb(0 0 0) 0%, rgb(0 0 0 / 0%) 100%);
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: -1;
+}
+.hero .hero-caption h1 {
+  color: var(--ligth);
+  font-size: 80px;
+  margin-bottom: 0;
+}
+.hero .hero-caption p {
+  color: var(--ligth);
+  font-size: 30px;
+  text-transform: capitalize;
+}
+/* digital-solution here  */
+
+.digital-solution .ds-card,
+.rc-card {
+  background: var(--ligth);
+  padding: 25px;
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow-color);
+  transition: all 0.5s;
+}
+.ds-card:hover,
+.rc-card:hover {
+  transform: translateY(-20px);
+  transition: all 0.5s;
+}
+.digital-solution .ds-card img {
+  width: 55px;
+  margin-bottom: 15px;
+}
+.digital-solution .rc-btn {
+  margin-top: 60px;
+}
+
+/* Team section design here  */
+.team {
+  background: rgb(8, 135, 110);
+  background: linear-gradient(
+    32deg,
+    rgba(8, 135, 110, 1) 0%,
+    rgba(26, 188, 175, 1) 46%
+  );
+}
+.team-profile-img img {
+  width: 130px;
+  height: 130px;
+  border-radius: 100%;
+  margin-bottom: 20px;
+  object-fit: cover;
+}
+.team-member h3 {
+  font-size: 23px;
+}
+.team-member .team-member-designation {
+  font-weight: 500;
+}
+
+/* werte section design here  */
+.werte .werte-wraper .card,
+.werte .werte-wraper .card img {
+  border-radius: var(--border-radius);
+}
+.werte .werte-wraper .card img {
+  height: 260px;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* contact section style here  */
+.contact-us .contact-details {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.contact-us .contact-details li a span svg {
+  margin-right: 12px;
+  width: 18px;
+}
+.contact-us .contact-details li {
+  margin-bottom: 8px;
+  color: var(--text-color);
+}
+.contact-us .contact-details li a:hover {
+  color: var(--accent);
+}
+.map-img img {
+  border-radius: var(--border-radius);
+}
+/* footer style here */
+footer {
+  background: var(--accent);
+  padding: 20px 0;
+}
